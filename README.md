@@ -30,8 +30,8 @@ Overall score: **3.8 / 10**
 
 Lowest-scoring checks:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Code-Review** (0/10) — Found 1/18 approved changesets -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 2 | 2 | 4 | 0 | 0 | 1 |
-| last60d | 2026-10-01 | 10 | 10 | 5 | 0 | 2 | 11 |
-| 90d | 2026-09-01 | 10 | 13 | 5 | 0 | 3 | 27 |
-| last180d | 2026-06-03 | 37 | 29 | 5 | 1 | 5 | 93 |
-| 360d | 2025-12-05 | 76 | 36 | 5 | 5 | 9 | 159 |
-| last720d | 2024-12-10 | 100 | 66 | 5 | 20 | 11 | 241 |
+| 30d | 2026-11-01 | 2 | 2 | 4 | 0 | 0 | 1 |
+| last60d | 2026-10-02 | 10 | 10 | 5 | 0 | 2 | 11 |
+| 90d | 2026-09-02 | 10 | 13 | 5 | 0 | 3 | 27 |
+| last180d | 2026-06-04 | 37 | 29 | 5 | 1 | 5 | 93 |
+| 360d | 2025-12-06 | 76 | 36 | 5 | 5 | 9 | 159 |
+| last720d | 2024-12-11 | 100 | 66 | 5 | 20 | 11 | 241 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for arkade lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:47:09Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:54:19Z._
