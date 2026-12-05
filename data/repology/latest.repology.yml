@@ -108,10 +108,23 @@
     - github@une-pause-cafe.fr
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: arkade
+  visiblename: arkade
+  version: 0.12.0
+  origversion: null
+  status: outdated
+  summary: Open Source Kubernetes Marketplace
+  maintainers:
+    - welteki@pm.me
+    - techknowlogick@gitea.com
+    - github@une-pause-cafe.fr
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: arkade
   visiblename: arkade
-  version: 0.11.116
+  version: 0.12.0
   origversion: null
   status: outdated
   summary: Open Source Kubernetes Marketplace
