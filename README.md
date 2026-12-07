@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 361 · **Merged PRs**: 585 · **Open PRs**: 5 · **Closed issues**: 483 · **Open issues**: 14 · **Commits**: 1244
+- **Releases**: 361 · **Merged PRs**: 585 · **Open PRs**: 6 · **Closed issues**: 483 · **Open issues**: 14 · **Commits**: 1244
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 1 | 3 | 0 | 0 | 1 |
-| last60d | 2026-10-07 | 5 | 5 | 4 | 0 | 2 | 11 |
-| 90d | 2026-09-07 | 10 | 10 | 5 | 0 | 3 | 27 |
-| last180d | 2026-06-09 | 37 | 29 | 5 | 1 | 5 | 93 |
-| 360d | 2025-12-11 | 76 | 36 | 5 | 4 | 9 | 159 |
-| last720d | 2024-12-16 | 100 | 66 | 5 | 20 | 11 | 241 |
+| 30d | 2026-11-07 | 1 | 1 | 4 | 0 | 0 | 0 |
+| last60d | 2026-10-08 | 4 | 5 | 5 | 0 | 2 | 8 |
+| 90d | 2026-09-08 | 10 | 10 | 6 | 0 | 3 | 27 |
+| last180d | 2026-06-10 | 37 | 29 | 6 | 1 | 5 | 93 |
+| 360d | 2025-12-12 | 76 | 36 | 6 | 4 | 9 | 159 |
+| last720d | 2024-12-17 | 100 | 66 | 6 | 20 | 11 | 241 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for arkade lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:55:03Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T08:35:54Z._
