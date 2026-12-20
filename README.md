@@ -14,11 +14,11 @@ x install arkade
 
 ## Code insight
 
-Total: **353,702** lines of code across **1199** files in the top 5 languages.
+Total: **354,014** lines of code across **1202** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 333,526 | 39,985 | 40,212 | 1124 |
+| Go | 333,838 | 39,995 | 40,227 | 1127 |
 | AssemblyGAS | 18,437 | 1,523 | 3,324 | 51 |
 | Sh | 1,220 | 65 | 103 | 11 |
 | Makefile | 303 | 37 | 71 | 8 |
@@ -42,8 +42,8 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `0.12.2` (2026-12-18)
-- **Last commit**: 2026-12-18
+- **Latest**: `0.12.3` (2026-12-19)
+- **Last commit**: 2026-12-19
 - **Assets in release**: 12
 
 ## Popularity
@@ -52,35 +52,35 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 362 · **Merged PRs**: 585 · **Open PRs**: 6 · **Closed issues**: 483 · **Open issues**: 14 · **Commits**: 1245
+- **Releases**: 363 · **Merged PRs**: 586 · **Open PRs**: 6 · **Closed issues**: 483 · **Open issues**: 14 · **Commits**: 1246
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 0 | 1 | 0 | 0 | 1 |
-| last60d | 2026-10-20 | 5 | 3 | 5 | 0 | 0 | 8 |
-| 90d | 2026-09-20 | 11 | 10 | 6 | 0 | 3 | 28 |
-| last180d | 2026-06-22 | 37 | 28 | 6 | 0 | 5 | 89 |
-| 360d | 2025-12-24 | 77 | 36 | 6 | 3 | 9 | 160 |
-| last720d | 2024-12-29 | 100 | 66 | 6 | 20 | 11 | 242 |
+| 30d | 2026-11-20 | 2 | 1 | 1 | 0 | 0 | 2 |
+| last60d | 2026-10-21 | 6 | 4 | 5 | 0 | 0 | 7 |
+| 90d | 2026-09-21 | 12 | 11 | 6 | 0 | 3 | 29 |
+| last180d | 2026-06-23 | 36 | 29 | 6 | 0 | 5 | 86 |
+| 360d | 2025-12-25 | 78 | 37 | 6 | 3 | 9 | 161 |
+| last720d | 2024-12-30 | 100 | 67 | 6 | 20 | 11 | 243 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [arkade](https://github.com/alexellis/arkade/releases/download/0.12.2/arkade) | 14.8 MiB | `other` |
-| [arkade-arm64](https://github.com/alexellis/arkade/releases/download/0.12.2/arkade-arm64) | 13.8 MiB | `other` |
-| [arkade-arm64.sha256](https://github.com/alexellis/arkade/releases/download/0.12.2/arkade-arm64.sha256) | 83 B | `other` |
-| [arkade-armhf](https://github.com/alexellis/arkade/releases/download/0.12.2/arkade-armhf) | 14.4 MiB | `other` |
-| [arkade-armhf.sha256](https://github.com/alexellis/arkade/releases/download/0.12.2/arkade-armhf.sha256) | 83 B | `other` |
-| [arkade-darwin](https://github.com/alexellis/arkade/releases/download/0.12.2/arkade-darwin) | 15.1 MiB | `native/darwin/x64` |
-| [arkade-darwin-arm64](https://github.com/alexellis/arkade/releases/download/0.12.2/arkade-darwin-arm64) | 14.0 MiB | `native/darwin/arm64` |
-| [arkade-darwin-arm64.sha256](https://github.com/alexellis/arkade/releases/download/0.12.2/arkade-darwin-arm64.sha256) | 90 B | `native/darwin/arm64` |
-| [arkade-darwin.sha256](https://github.com/alexellis/arkade/releases/download/0.12.2/arkade-darwin.sha256) | 84 B | `native/darwin/x64` |
-| [arkade.exe](https://github.com/alexellis/arkade/releases/download/0.12.2/arkade.exe) | 15.3 MiB | `other` |
-| [arkade.exe.sha256](https://github.com/alexellis/arkade/releases/download/0.12.2/arkade.exe.sha256) | 81 B | `other` |
-| [arkade.sha256](https://github.com/alexellis/arkade/releases/download/0.12.2/arkade.sha256) | 77 B | `other` |
+| [arkade](https://github.com/alexellis/arkade/releases/download/0.12.3/arkade) | 14.8 MiB | `other` |
+| [arkade-arm64](https://github.com/alexellis/arkade/releases/download/0.12.3/arkade-arm64) | 13.8 MiB | `other` |
+| [arkade-arm64.sha256](https://github.com/alexellis/arkade/releases/download/0.12.3/arkade-arm64.sha256) | 83 B | `other` |
+| [arkade-armhf](https://github.com/alexellis/arkade/releases/download/0.12.3/arkade-armhf) | 14.4 MiB | `other` |
+| [arkade-armhf.sha256](https://github.com/alexellis/arkade/releases/download/0.12.3/arkade-armhf.sha256) | 83 B | `other` |
+| [arkade-darwin](https://github.com/alexellis/arkade/releases/download/0.12.3/arkade-darwin) | 15.1 MiB | `native/darwin/x64` |
+| [arkade-darwin-arm64](https://github.com/alexellis/arkade/releases/download/0.12.3/arkade-darwin-arm64) | 14.0 MiB | `native/darwin/arm64` |
+| [arkade-darwin-arm64.sha256](https://github.com/alexellis/arkade/releases/download/0.12.3/arkade-darwin-arm64.sha256) | 90 B | `native/darwin/arm64` |
+| [arkade-darwin.sha256](https://github.com/alexellis/arkade/releases/download/0.12.3/arkade-darwin.sha256) | 84 B | `native/darwin/x64` |
+| [arkade.exe](https://github.com/alexellis/arkade/releases/download/0.12.3/arkade.exe) | 15.3 MiB | `other` |
+| [arkade.exe.sha256](https://github.com/alexellis/arkade/releases/download/0.12.3/arkade.exe.sha256) | 81 B | `other` |
+| [arkade.sha256](https://github.com/alexellis/arkade/releases/download/0.12.3/arkade.sha256) | 77 B | `other` |
 
 ## Improve this data
 
@@ -91,4 +91,4 @@ Install metadata for arkade lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:28:32Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:18:22Z._
