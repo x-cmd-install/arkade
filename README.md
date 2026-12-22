@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 2 | 1 | 1 | 0 | 0 | 2 |
-| last60d | 2026-10-22 | 6 | 4 | 5 | 0 | 0 | 7 |
-| 90d | 2026-09-22 | 12 | 11 | 6 | 0 | 3 | 29 |
-| last180d | 2026-06-24 | 36 | 29 | 6 | 0 | 5 | 86 |
-| 360d | 2025-12-26 | 78 | 37 | 6 | 3 | 9 | 161 |
-| last720d | 2024-12-31 | 100 | 67 | 6 | 20 | 11 | 243 |
+| 30d | 2026-11-22 | 2 | 1 | 1 | 0 | 0 | 2 |
+| last60d | 2026-10-23 | 5 | 3 | 5 | 0 | 0 | 7 |
+| 90d | 2026-09-23 | 12 | 11 | 6 | 0 | 3 | 29 |
+| last180d | 2026-06-25 | 36 | 29 | 6 | 0 | 5 | 86 |
+| 360d | 2025-12-27 | 78 | 37 | 6 | 3 | 9 | 161 |
+| last720d | 2025-01-01 | 100 | 67 | 6 | 20 | 11 | 243 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for arkade lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:54:19Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:03:25Z._
