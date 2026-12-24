@@ -1,3 +1,16 @@
+- repo: nix_unstable
+  srcname: arkade
+  visiblename: arkade
+  version: 0.12.0
+  origversion: null
+  status: outdated
+  summary: Open Source Kubernetes Marketplace
+  maintainers:
+    - welteki@pm.me
+    - techknowlogick@gitea.com
+    - github@une-pause-cafe.fr
+  licenses:
+    - MIT
 - repo: aur
   srcname: arkade-bin
   binname: arkade-bin
@@ -13,7 +26,7 @@
 - repo: chocolatey
   binname: arkade
   visiblename: Arkade (Latest)
-  version: 0.12.1
+  version: 0.12.3
   origversion: null
   status: newest
   summary: arkade - The Open Source Kubernetes Marketplace
@@ -32,7 +45,7 @@
 - repo: homebrew
   srcname: arkade
   visiblename: arkade
-  version: 0.12.1
+  version: 0.12.3
   origversion: null
   status: newest
   summary: Open Source Kubernetes Marketplace
@@ -121,19 +134,6 @@
     - github@une-pause-cafe.fr
   licenses:
     - MIT
-- repo: nix_unstable
-  srcname: arkade
-  visiblename: arkade
-  version: 0.12.0
-  origversion: null
-  status: outdated
-  summary: Open Source Kubernetes Marketplace
-  maintainers:
-    - welteki@pm.me
-    - techknowlogick@gitea.com
-    - github@une-pause-cafe.fr
-  licenses:
-    - MIT
 - repo: opensuse_tumbleweed
   subrepo: src-oss
   srcname: arkade
@@ -144,11 +144,23 @@
     - arkade-bash-completion
     - arkade-zsh-completion
   visiblename: arkade
-  version: 0.12.1
-  origversion: 0.12.1-1.1
+  version: 0.12.3
+  origversion: 0.12.3-1.1
   status: newest
   summary: Open Source Kubernetes Marketplace
   licenses:
     - Apache-2.0
   categories:
     - Unspecified
+- repo: vaur
+  srcname: arkade-bin
+  binname: arkade-bin
+  visiblename: arkade-bin
+  version: 0.8.46
+  origversion: 1:0.8.46-1
+  status: outdated
+  summary: Your one-stop CLI for Kubernetes. provides a simple CLI with strongly-typed flags to install charts and apps to your cluster in one command.
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - MIT
