@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 15532192,
       "digest": "sha256:6f90d0e822a17b0849c913ab1d5aacd1e11775d472ddadc9d1974796aea834ee",
-      "download_count": 14543,
+      "download_count": 16048,
       "created_at": "2026-12-19T09:24:18Z",
       "updated_at": "2026-12-19T09:24:20Z",
       "browser_download_url": "https://github.com/alexellis/arkade/releases/download/0.12.3/arkade"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 14418080,
       "digest": "sha256:4e4c9f38155265a88a67b29e740ec12bad97cfe1d9ce122f379f5d7c2622162f",
-      "download_count": 478,
+      "download_count": 596,
       "created_at": "2026-12-19T09:24:20Z",
       "updated_at": "2026-12-19T09:24:21Z",
       "browser_download_url": "https://github.com/alexellis/arkade/releases/download/0.12.3/arkade-arm64"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 83,
       "digest": "sha256:04b49e6140062b66ca04c011cf523316ebc7ea5e92eb69760968c6b9662df597",
-      "download_count": 21,
+      "download_count": 25,
       "created_at": "2026-12-19T09:24:22Z",
       "updated_at": "2026-12-19T09:24:22Z",
       "browser_download_url": "https://github.com/alexellis/arkade/releases/download/0.12.3/arkade-arm64.sha256"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 15073440,
       "digest": "sha256:2ccf2a6aff26ad3def76b6b2e93b62e1d9a2017ff9a3030be15a70af1744fa29",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-19T09:24:22Z",
       "updated_at": "2026-12-19T09:24:25Z",
       "browser_download_url": "https://github.com/alexellis/arkade/releases/download/0.12.3/arkade-armhf"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 83,
       "digest": "sha256:43c0cbdd00107652caeb0b4a10a755490586abc007911f6d8dbabbfea56baad2",
-      "download_count": 10,
+      "download_count": 13,
       "created_at": "2026-12-19T09:24:25Z",
       "updated_at": "2026-12-19T09:24:25Z",
       "browser_download_url": "https://github.com/alexellis/arkade/releases/download/0.12.3/arkade-armhf.sha256"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 15864720,
       "digest": "sha256:d2056841ef9163056e0dd6b3d1287d7de86412c83a51eca8c14b1443b3487698",
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2026-12-19T09:24:26Z",
       "updated_at": "2026-12-19T09:24:27Z",
       "browser_download_url": "https://github.com/alexellis/arkade/releases/download/0.12.3/arkade-darwin"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 14725170,
       "digest": "sha256:bd907f790d72ef77494ece13ded352cb8b5adab9f08f8ef85b443a6b243077b1",
-      "download_count": 32,
+      "download_count": 33,
       "created_at": "2026-12-19T09:24:28Z",
       "updated_at": "2026-12-19T09:24:29Z",
       "browser_download_url": "https://github.com/alexellis/arkade/releases/download/0.12.3/arkade-darwin-arm64"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 90,
       "digest": "sha256:50597dcc0a29f609432abec8d025b77ef32697d7c0b0ffe01f47886241278df3",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-19T09:24:29Z",
       "updated_at": "2026-12-19T09:24:30Z",
       "browser_download_url": "https://github.com/alexellis/arkade/releases/download/0.12.3/arkade-darwin-arm64.sha256"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 84,
       "digest": "sha256:46f32ccbdbad86a1c6669e62b29f41e27619401e08bc02fb02bc18e9bbf2403b",
-      "download_count": 11,
+      "download_count": 13,
       "created_at": "2026-12-19T09:24:30Z",
       "updated_at": "2026-12-19T09:24:31Z",
       "browser_download_url": "https://github.com/alexellis/arkade/releases/download/0.12.3/arkade-darwin.sha256"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 16019968,
       "digest": "sha256:ac1d6ea5708d0c3e29e8acc645933e97e75f2f8876711ff288df589ad0ef2eb4",
-      "download_count": 35,
+      "download_count": 40,
       "created_at": "2026-12-19T09:24:31Z",
       "updated_at": "2026-12-19T09:24:33Z",
       "browser_download_url": "https://github.com/alexellis/arkade/releases/download/0.12.3/arkade.exe"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 81,
       "digest": "sha256:f29dd7d5042d2fbd179cf4cf4a4517fe01d1db049257d0b1e1bf5d6829646f32",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-12-19T09:24:33Z",
       "updated_at": "2026-12-19T09:24:33Z",
       "browser_download_url": "https://github.com/alexellis/arkade/releases/download/0.12.3/arkade.exe.sha256"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 77,
       "digest": "sha256:586cca343eb3c0806fd48587faeb554080e433ecf7cbe66c0d5e13c763dbee80",
-      "download_count": 458,
+      "download_count": 460,
       "created_at": "2026-12-19T09:24:34Z",
       "updated_at": "2026-12-19T09:24:34Z",
       "browser_download_url": "https://github.com/alexellis/arkade/releases/download/0.12.3/arkade.sha256"
