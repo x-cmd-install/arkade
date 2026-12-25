@@ -24,16 +24,6 @@ x install arkade
 | Makefile | 303 | 37 | 71 | 8 |
 | Yaml | 85 | 9 | 17 | 5 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **3.8 / 10**
-
-评分最低的几项:
-
-- **Code-Review** (0/10) — Found 1/18 approved changesets -- score normalized to 0
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/alexellis/arkade>
@@ -58,12 +48,12 @@ x install arkade
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 2 | 1 | 1 | 0 | 0 | 2 |
-| last60d | 2026-10-25 | 4 | 3 | 5 | 0 | 0 | 7 |
-| 90d | 2026-09-25 | 12 | 11 | 6 | 0 | 3 | 29 |
-| last180d | 2026-06-27 | 36 | 29 | 6 | 0 | 5 | 86 |
-| 360d | 2025-12-29 | 78 | 37 | 6 | 3 | 9 | 161 |
-| last720d | 2025-01-03 | 100 | 67 | 6 | 20 | 11 | 243 |
+| 30d | 2026-11-25 | 2 | 1 | 1 | 0 | 0 | 2 |
+| last60d | 2026-10-26 | 4 | 3 | 5 | 0 | 0 | 7 |
+| 90d | 2026-09-26 | 12 | 11 | 6 | 0 | 3 | 29 |
+| last180d | 2026-06-28 | 36 | 29 | 6 | 0 | 5 | 86 |
+| 360d | 2025-12-30 | 78 | 37 | 6 | 3 | 9 | 161 |
+| last720d | 2025-01-04 | 100 | 67 | 6 | 20 | 11 | 243 |
 
 ## Release 资产
 
@@ -101,4 +91,4 @@ arkade 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T06:23:28Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T06:26:56Z._
