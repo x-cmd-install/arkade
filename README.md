@@ -24,6 +24,16 @@ Total: **354,014** lines of code across **1202** files in the top 5 languages.
 | Makefile | 303 | 37 | 71 | 8 |
 | Yaml | 85 | 9 | 17 | 5 |
 
+## OpenSSF Scorecard
+
+Overall score: **3.8 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (0/10) — Found 1/18 approved changesets -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## Source
 
 - **Upstream**: <https://github.com/alexellis/arkade>
@@ -48,12 +58,12 @@ Total: **354,014** lines of code across **1202** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 2 | 1 | 1 | 0 | 1 | 2 |
-| last60d | 2026-11-01 | 4 | 3 | 5 | 0 | 1 | 7 |
-| 90d | 2026-10-02 | 12 | 11 | 6 | 0 | 3 | 25 |
-| last180d | 2026-07-04 | 31 | 27 | 6 | 0 | 6 | 76 |
-| 360d | 2026-01-05 | 78 | 37 | 6 | 3 | 9 | 161 |
-| last720d | 2025-01-10 | 100 | 67 | 6 | 19 | 12 | 243 |
+| 30d | 2026-12-02 | 2 | 1 | 1 | 0 | 1 | 2 |
+| last60d | 2026-11-02 | 4 | 3 | 5 | 0 | 1 | 7 |
+| 90d | 2026-10-03 | 12 | 11 | 6 | 0 | 3 | 25 |
+| last180d | 2026-07-05 | 31 | 27 | 6 | 0 | 6 | 76 |
+| 360d | 2026-01-06 | 78 | 37 | 6 | 3 | 9 | 161 |
+| last720d | 2025-01-11 | 100 | 67 | 6 | 19 | 12 | 243 |
 
 ## Release assets
 
@@ -81,4 +91,4 @@ Install metadata for arkade lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:50:32Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:15:13Z._
